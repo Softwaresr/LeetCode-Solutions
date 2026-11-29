@@ -2214,9 +2214,11 @@
 ## Graph Theory
 |  |
 | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Softwaresr/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/Softwaresr/LeetCode-Solutions/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 ## Union-Find
 |  |
 | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Softwaresr/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2573-find-the-string-with-lcp](https://github.com/Softwaresr/LeetCode-Solutions/tree/master/2573-find-the-string-with-lcp) |
 <!---LeetCode Topics End-->
